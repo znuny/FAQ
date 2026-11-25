@@ -94,6 +94,42 @@ $Selenium->RunTest(
             );
         }
 
+        # create invalid test FAQ
+        my $InvalidFAQSolution = 'Selenium Invalid Solution ' . $Helper->GetRandomID();
+
+        my $InvalidItemID = $FAQObject->FAQAdd(
+            Title       => 'FAQ ' . $Helper->GetRandomID(),
+            CategoryID  => 1,
+            StateID     => 3,
+            LanguageID  => 1,
+            Field3      => $InvalidFAQSolution,
+            Approved    => 1,
+            ValidID     => 2,
+            UserID      => 1,
+            ContentType => 'text/html',
+        );
+        $Self->True(
+            $InvalidItemID,
+            "Invalid FAQ is created - $InvalidItemID",
+        );
+
+        # navigate to PublicFAQPrint screen of invalid test FAQ
+        $Selenium->get("${ScriptAlias}public.pl?Action=PublicFAQPrint;ItemID=$InvalidItemID");
+
+        $Self->False(
+            index( $Selenium->get_page_source(), $InvalidFAQSolution ) > -1,
+            "Content of invalid FAQ is not shown on print screen",
+        );
+
+        my $InvalidSuccess = $FAQObject->FAQDelete(
+            ItemID => $InvalidItemID,
+            UserID => 1,
+        );
+        $Self->True(
+            $InvalidSuccess,
+            "Invalid FAQ is deleted - $InvalidItemID",
+        );
+
         # delete test created FAQ
         my $Success = $FAQObject->FAQDelete(
             ItemID => $ItemID,

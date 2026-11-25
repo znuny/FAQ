@@ -62,6 +62,10 @@ sub Run {
         return $LayoutObject->CustomerFatalError();
     }
 
+    # get the valid ids
+    my @ValidIDs      = $Kernel::OM->Get('Kernel::System::Valid')->ValidIDsGet();
+    my %ValidIDLookup = map { $_ => 1 } @ValidIDs;
+
     # check user permission
     my $Permission = $FAQObject->CheckCategoryCustomerPermission(
         CustomerUser => $Self->{UserLogin},
@@ -82,6 +86,7 @@ sub Run {
     if (
         !$Permission
         || !$FAQData{Approved}
+        || !$ValidIDLookup{ $FAQData{ValidID} }
         || !$InterfaceStates->{ $FAQData{StateTypeID} }
         )
     {
