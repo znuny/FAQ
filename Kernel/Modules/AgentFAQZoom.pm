@@ -130,7 +130,8 @@ sub Run {
         # Build base URL for in-line images.
         my $SessionID = '';
         if ( $Self->{SessionID} && !$Self->{SessionIDCookie} ) {
-            $SessionID = ';' . $Self->{SessionName} . '=' . $Self->{SessionID};
+            my $URLEncodedSessionID = $LayoutObject->LinkEncode( $Self->{SessionID} );
+            $SessionID = ';' . $Self->{SessionName} . '=' . $URLEncodedSessionID;
             $FieldContent =~ s{
                 (Action=AgentFAQZoom;Subaction=DownloadAttachment;ItemID=\d+;FileID=\d+)
             }{$1$SessionID}gmsx;
@@ -171,6 +172,7 @@ sub Run {
             Type        => 'inline',
             ContentType => 'text/html',
             Content     => $FieldContent,
+            Sandbox     => 1,
         );
     }
 
