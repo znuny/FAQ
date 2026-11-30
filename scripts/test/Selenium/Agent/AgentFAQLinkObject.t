@@ -198,38 +198,38 @@ $Selenium->RunTest(
         # Check for "default" visible columns in the Linked FAQ widget.
         $Self->Is(
             $Selenium->execute_script(
-                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(1)').text();"
+                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(1) span.Gray').text().trim();"
             ),
-            ' FAQ# ',
+            'FAQ#',
             'Default 1st column name',
         );
         $Self->Is(
             $Selenium->execute_script(
-                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(2)').text();"
+                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(2) span.Gray').text().trim();"
             ),
-            ' Title ',
+            'Title',
             'Default 2nd column name',
         );
         $Self->Is(
             $Selenium->execute_script(
-                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(3)').text();"
+                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(3) span.Gray').text().trim();"
             ),
-            ' State ',
+            'State',
             'Default 3th column name',
         );
         $Self->Is(
             $Selenium->execute_script(
-                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(4)').text();"
+                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(4) span.Gray').text().trim();"
             ),
-            ' Created ',
+            'Created',
             'Default 4th column name',
         );
 
         $Self->Is(
             $Selenium->execute_script(
-                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(5)').text();"
+                "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(5) span.Gray').text().trim();"
             ),
-            ' Linked as ',
+            'Linked as',
             'Default 5th column name',
         );
 
@@ -290,28 +290,28 @@ $Selenium->RunTest(
             # Check for "updated" visible columns in the Linked FAQ widget.
             $Self->Is(
                 $Selenium->execute_script(
-                    "return \$('#WidgetFAQ .DataTable thead tr th:eq(0)').text().trim();"
+                    "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(1) span.Gray').text().trim();"
                 ),
                 'FAQ#',
                 'Updated 1st column name',
             );
             $Self->Is(
                 $Selenium->execute_script(
-                    "return \$('#WidgetFAQ .DataTable thead tr th:eq(1)').text().trim();"
+                    "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(2) span.Gray').text().trim();"
                 ),
                 'Approved',
                 'Updated 2nd column name',
             );
             $Self->Is(
                 $Selenium->execute_script(
-                    "return \$('#WidgetFAQ .DataTable thead tr th:eq(2)').text().trim();"
+                    "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(3) span.Gray').text().trim();"
                 ),
                 'Title',
                 'Updated 3rd column name',
             );
             $Self->Is(
                 $Selenium->execute_script(
-                    "return \$('#WidgetFAQ .DataTable thead tr th:eq(3)').text().trim();"
+                    "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(4) span.Gray').text().trim();"
                 ),
                 'Created',
                 'Updated 4th column name',
@@ -319,7 +319,7 @@ $Selenium->RunTest(
 
             $Self->Is(
                 $Selenium->execute_script(
-                    "return \$('#WidgetFAQ .DataTable thead tr th:eq(4)').text().trim();"
+                    "return \$('#WidgetFAQ .DataTable thead tr th:nth-child(5) span.Gray').text().trim();"
                 ),
                 'State',
                 'Updated 5th column name',
