@@ -93,7 +93,7 @@ Die Autovervollständigung ab Version 6.4 ermöglicht Nutzern, mit dem Schlüsse
 
 z. B. ??password
 
-![Ergebnisse der Autovervollständigung](doc/de/images/faq_autocomplete.png){width="100%"}
+![Ergebnisse der Autovervollständigung](doc/en/images/faq_autocomplete.png){width="100%"}
 
 ## Links über den Kategorienamen erstellen
 

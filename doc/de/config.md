@@ -1454,11 +1454,11 @@ Der angemeldete Benutzer muss Mitglied der Gruppe „admin“ sein.
 
 Mit dem FAQ-Paket erscheint bei der Kundenticket-Erstellung ein neues Widget. Es soll Kunden direkt eine hilfreiche Lösung ohne Ticket anbieten. Betreff oder Text eingeben, um hilfreiche Ressourcen zu erhalten.
 
-![Hilfreiche Artikel für Kunden](doc/de/images/ThisMightBeHelpful-Customer-Initial.jpg){width="100%"}
+![Hilfreiche Artikel für Kunden](doc/en/images/ThisMightBeHelpful-Customer-Initial.jpg){width="100%"}
 
 Für die hilfreiche Artikelliste werden externe und öffentliche FAQ-Artikel berücksichtigt (nur in Standardsprache oder Benutzersprache).
 
-![Suchergebnis für Kunden](doc/de/images/ThisMightBeHelpful-Customer-Result.jpg){width="100%"}
+![Suchergebnis für Kunden](doc/en/images/ThisMightBeHelpful-Customer-Result.jpg){width="100%"}
 
 ## Verwandte Artikel (Das könnte hilfreich sein bei der Agenten-Ticket-Erstellung)
 
@@ -1466,7 +1466,7 @@ Bei Telefon- und E-Mail-Ticket-Erstellung erscheint ein Widget, das Agenten pass
 
 Berücksichtigt werden interne, externe und öffentliche FAQ-Artikel (nur in Standardsprache oder Benutzersprache).
 
-![Suchergebnis für Agenten](doc/de/images/ThisMightBeHelpful-Agent-Result.jpg){width="100%"}
+![Suchergebnis für Agenten](doc/en/images/ThisMightBeHelpful-Agent-Result.jpg){width="100%"}
 
 ## Sammlung/Sortierung der verwandten (hilfreichen) Artikel
 
